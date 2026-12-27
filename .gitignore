@@ -1,7 +1,6 @@
 # Node
 node_modules/
 dist/
-.env*
 .DS_Store
 
 # Rust
@@ -29,3 +28,4 @@ coverage/
 /.next
 /stellargrant-fe/.next
 
+config.bat
